@@ -4,12 +4,12 @@
     <title>The Claude Times</title>
     <link>https://raw.githubusercontent.com/Matthewhdk2/kindle-daily/main/feed.xml</link>
     <description>A daily newspaper generated each morning for Matthew.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 22:56:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:00:37 +0000</lastBuildDate>
     <item>
       <title>The Claude Times — Monday 21 December 2026</title>
       <link>https://raw.githubusercontent.com/Matthewhdk2/kindle-daily/main/feed.xml#2026-12-21</link>
       <guid isPermaLink="false">2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 22:56:39 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 23:00:37 +0000</pubDate>
       <description><![CDATA[<style>
 body{font-family:"Noto Serif",serif;text-align:justify;line-height:1.4}
 h1.masthead{font-family:"Noto Serif",serif;font-size:2.1em;text-align:center;letter-spacing:.03em;margin:0 0 .05em;padding-bottom:.1em;border-bottom:4px double #000;font-weight:700}
@@ -24,42 +24,66 @@ p.lede{text-indent:0;font-weight:600}
 .kicker{text-align:center;font-style:italic;font-size:.8em;color:#444;margin-top:1.6em;border-top:1px solid #000;padding-top:.4em}
 </style>
 <h1 class="masthead">The Claude Times</h1>
-<div class="dateline">Sample Edition &middot; Seeheim-Jugenheim &middot; preview of the real daily format</div>
+<div class="dateline">Monday, 21 December 2026 &middot; Seeheim-Jugenheim Edition</div>
 
 <h2 class="section">Artificial Intelligence</h2>
-<h3 class="headline">A day's leading AI story, set like a news report</h3>
+<h3 class="headline">OpenAI says GPT-Ada helped physicists crack decades-old problems</h3>
 <p class="byline">By the AI Desk</p>
-<p class="lede">This is where the morning's biggest development in AI opens, with a bold lede line to draw the eye.</p>
-<p>Supporting paragraphs follow in justified serif body text with indented openings, the way a newspaper column reads. Each morning this is filled with real, current reporting on new models and breakthroughs from Anthropic, Google and others.</p>
+<p class="lede">OpenAI has published two preprints in which physicists describe using its GPT-Ada system to make genuine progress on problems that had resisted solution for decades.</p>
+<p>The company frames scientific discovery as one of the most promising uses of advanced AI, with researchers using the model as a collaborator on hard theoretical work rather than a simple answer engine. The papers are early-stage preprints, so the results still await the usual scrutiny from the wider physics community.</p>
+
+<h3 class="headline">Anthropic&rsquo;s new Claude rules draw charges of inconsistency</h3>
+<p class="byline">By the AI Desk</p>
+<p>A fresh set of usage rules for Anthropic&rsquo;s Claude has prompted accusations of hypocrisy, with critics contrasting the tighter stance against the founders&rsquo; earlier published work on how to build ever more capable models. The debate reflects a wider industry tension between racing ahead on capability and holding a firm line on safety.</p>
 
 <h2 class="section">World</h2>
-<h3 class="headline">Top global-politics headline of the day</h3>
+<h3 class="headline">Washington steps up pressure on Cuba</h3>
 <p class="byline">By the World Desk</p>
-<p class="lede">The leading international story, summarised cleanly.</p>
-<p>Two or three tight paragraphs give you the substance without the clutter.</p>
+<p class="lede">US Secretary of State Marco Rubio branded Cuba a failed state and said Washington would do what it can to accelerate political change on the island.</p>
+<p>The remarks mark a sharpening of American rhetoric toward Havana and add to a year in which the US has taken a markedly more assertive posture across the hemisphere.</p>
+
+<h3 class="headline">Israel&rsquo;s new government looks to win over Trump</h3>
+<p class="byline">By the World Desk</p>
+<p>Following the departure of Benjamin Netanyahu, Israel&rsquo;s new leadership under Gadi Eisenkot faces the early test of securing a working relationship with the Trump administration, against a backdrop of continuing street protests at home.</p>
 
 <h2 class="section">Economics</h2>
-<h3 class="headline">Markets and the economy</h3>
+<h3 class="headline">US House passes AI chip export curbs, sending bill to Trump</h3>
 <p class="byline">By the Business Desk</p>
-<p>The day's key economic story in brief.</p>
+<p class="lede">The US House has passed a package of AI chip export restrictions, formally the Export Controls Modernization Act, sending it to President Trump&rsquo;s desk.</p>
+<p>Analysts warn the measure could reduce the revenue of Dutch equipment maker ASML by roughly a tenth and would also catch Japanese suppliers such as Canon, Nikon and Tokyo Electron. Beijing has previously signalled it could retaliate by tightening exports of rare-earth materials. It was unclear on Monday whether Trump would sign the bill into law.</p>
+
+<h3 class="headline">Wall Street rally runs into a fourth day</h3>
+<p class="byline">By the Business Desk</p>
+<p>US stocks pushed higher for a fourth straight session as investors looked ahead to fresh inflation data. In deal news, Capital One agreed to buy Cars.com for about &dollar;993 million.</p>
 
 <h2 class="section">Germany</h2>
-<h3 class="headline">Biggest German headline, in English</h3>
+<h3 class="headline">Germany marks ten years since the Breitscheidplatz attack</h3>
 <p class="byline">By the Germany Desk</p>
-<p>Domestic news from Germany, written for an English reader.</p>
+<p class="lede">Germany is marking a decade since the Christmas-market attack at Berlin&rsquo;s Breitscheidplatz, with commemorations for the victims of one of the country&rsquo;s deadliest recent terror attacks.</p>
+<p>The anniversary has renewed public reflection on security at seasonal markets and on the support offered to survivors and bereaved families.</p>
+
+<h3 class="headline">SPD presents new leadership duo</h3>
+<p class="byline">By the Germany Desk</p>
+<p>The Social Democrats have put forward a new leadership pairing, with Manuela Schwesig and Hubertus Heil stepping into the party&rsquo;s top roles as it looks to steady itself.</p>
 
 <h2 class="section">United Kingdom</h2>
-<h3 class="headline">Leading UK story</h3>
+<h3 class="headline">Study warns weak economic hope puts UK democracy at risk</h3>
 <p class="byline">By the UK Desk</p>
-<p>The top English headline of the day.</p>
+<p class="lede">A new study finds that a widespread lack of economic optimism in Britain is straining faith in democracy itself, according to The Guardian.</p>
+<p>The research lands amid continued debate over living standards and growth, and feeds into a wider argument about whether voters feel the political system can still deliver for them.</p>
+
+<h3 class="headline">Westminster: row over House of Lords reform</h3>
+<p class="byline">By the UK Desk</p>
+<p>Downing Street moved to play down talk of a rift with the Palace over plans to reform the House of Lords. Deputy Prime Minister Angela Rayner described the King as &ldquo;fantastic&rdquo; as the government sought to cool the story.</p>
 
 <h2 class="section">The Weather</h2>
 <div class="weatherbox">
-<b>Seeheim-Jugenheim &mdash; Today</b><br>
-High 00&deg;C &middot; Low 00&deg;C &middot; conditions<br>
-Rain 00&percnt; &middot; Wind 00 km/h<br>
-Sunrise 00:00 &middot; Sunset 00:00
+<b>Seeheim-Jugenheim &mdash; Tuesday 22 December</b><br>
+High 7&deg;C &middot; Low 2&deg;C &middot; foggy, cold, dry<br>
+Rain: none expected &middot; Wind: light, around 8 km/h<br>
+Sunrise ~08:20 &middot; Sunset ~16:25 (approx.)
 </div>
+<p>A grey, foggy and cold day in the Bergstra&szlig;e, staying dry throughout. Little wind, so it will feel calm but raw &mdash; worth a warm coat and allowing extra time if the fog settles on the roads.</p>
 
 <div class="kicker">The Claude Times &middot; generated automatically each morning</div>
 ]]></description>
@@ -77,42 +101,66 @@ p.lede{text-indent:0;font-weight:600}
 .kicker{text-align:center;font-style:italic;font-size:.8em;color:#444;margin-top:1.6em;border-top:1px solid #000;padding-top:.4em}
 </style>
 <h1 class="masthead">The Claude Times</h1>
-<div class="dateline">Sample Edition &middot; Seeheim-Jugenheim &middot; preview of the real daily format</div>
+<div class="dateline">Monday, 21 December 2026 &middot; Seeheim-Jugenheim Edition</div>
 
 <h2 class="section">Artificial Intelligence</h2>
-<h3 class="headline">A day's leading AI story, set like a news report</h3>
+<h3 class="headline">OpenAI says GPT-Ada helped physicists crack decades-old problems</h3>
 <p class="byline">By the AI Desk</p>
-<p class="lede">This is where the morning's biggest development in AI opens, with a bold lede line to draw the eye.</p>
-<p>Supporting paragraphs follow in justified serif body text with indented openings, the way a newspaper column reads. Each morning this is filled with real, current reporting on new models and breakthroughs from Anthropic, Google and others.</p>
+<p class="lede">OpenAI has published two preprints in which physicists describe using its GPT-Ada system to make genuine progress on problems that had resisted solution for decades.</p>
+<p>The company frames scientific discovery as one of the most promising uses of advanced AI, with researchers using the model as a collaborator on hard theoretical work rather than a simple answer engine. The papers are early-stage preprints, so the results still await the usual scrutiny from the wider physics community.</p>
+
+<h3 class="headline">Anthropic&rsquo;s new Claude rules draw charges of inconsistency</h3>
+<p class="byline">By the AI Desk</p>
+<p>A fresh set of usage rules for Anthropic&rsquo;s Claude has prompted accusations of hypocrisy, with critics contrasting the tighter stance against the founders&rsquo; earlier published work on how to build ever more capable models. The debate reflects a wider industry tension between racing ahead on capability and holding a firm line on safety.</p>
 
 <h2 class="section">World</h2>
-<h3 class="headline">Top global-politics headline of the day</h3>
+<h3 class="headline">Washington steps up pressure on Cuba</h3>
 <p class="byline">By the World Desk</p>
-<p class="lede">The leading international story, summarised cleanly.</p>
-<p>Two or three tight paragraphs give you the substance without the clutter.</p>
+<p class="lede">US Secretary of State Marco Rubio branded Cuba a failed state and said Washington would do what it can to accelerate political change on the island.</p>
+<p>The remarks mark a sharpening of American rhetoric toward Havana and add to a year in which the US has taken a markedly more assertive posture across the hemisphere.</p>
+
+<h3 class="headline">Israel&rsquo;s new government looks to win over Trump</h3>
+<p class="byline">By the World Desk</p>
+<p>Following the departure of Benjamin Netanyahu, Israel&rsquo;s new leadership under Gadi Eisenkot faces the early test of securing a working relationship with the Trump administration, against a backdrop of continuing street protests at home.</p>
 
 <h2 class="section">Economics</h2>
-<h3 class="headline">Markets and the economy</h3>
+<h3 class="headline">US House passes AI chip export curbs, sending bill to Trump</h3>
 <p class="byline">By the Business Desk</p>
-<p>The day's key economic story in brief.</p>
+<p class="lede">The US House has passed a package of AI chip export restrictions, formally the Export Controls Modernization Act, sending it to President Trump&rsquo;s desk.</p>
+<p>Analysts warn the measure could reduce the revenue of Dutch equipment maker ASML by roughly a tenth and would also catch Japanese suppliers such as Canon, Nikon and Tokyo Electron. Beijing has previously signalled it could retaliate by tightening exports of rare-earth materials. It was unclear on Monday whether Trump would sign the bill into law.</p>
+
+<h3 class="headline">Wall Street rally runs into a fourth day</h3>
+<p class="byline">By the Business Desk</p>
+<p>US stocks pushed higher for a fourth straight session as investors looked ahead to fresh inflation data. In deal news, Capital One agreed to buy Cars.com for about &dollar;993 million.</p>
 
 <h2 class="section">Germany</h2>
-<h3 class="headline">Biggest German headline, in English</h3>
+<h3 class="headline">Germany marks ten years since the Breitscheidplatz attack</h3>
 <p class="byline">By the Germany Desk</p>
-<p>Domestic news from Germany, written for an English reader.</p>
+<p class="lede">Germany is marking a decade since the Christmas-market attack at Berlin&rsquo;s Breitscheidplatz, with commemorations for the victims of one of the country&rsquo;s deadliest recent terror attacks.</p>
+<p>The anniversary has renewed public reflection on security at seasonal markets and on the support offered to survivors and bereaved families.</p>
+
+<h3 class="headline">SPD presents new leadership duo</h3>
+<p class="byline">By the Germany Desk</p>
+<p>The Social Democrats have put forward a new leadership pairing, with Manuela Schwesig and Hubertus Heil stepping into the party&rsquo;s top roles as it looks to steady itself.</p>
 
 <h2 class="section">United Kingdom</h2>
-<h3 class="headline">Leading UK story</h3>
+<h3 class="headline">Study warns weak economic hope puts UK democracy at risk</h3>
 <p class="byline">By the UK Desk</p>
-<p>The top English headline of the day.</p>
+<p class="lede">A new study finds that a widespread lack of economic optimism in Britain is straining faith in democracy itself, according to The Guardian.</p>
+<p>The research lands amid continued debate over living standards and growth, and feeds into a wider argument about whether voters feel the political system can still deliver for them.</p>
+
+<h3 class="headline">Westminster: row over House of Lords reform</h3>
+<p class="byline">By the UK Desk</p>
+<p>Downing Street moved to play down talk of a rift with the Palace over plans to reform the House of Lords. Deputy Prime Minister Angela Rayner described the King as &ldquo;fantastic&rdquo; as the government sought to cool the story.</p>
 
 <h2 class="section">The Weather</h2>
 <div class="weatherbox">
-<b>Seeheim-Jugenheim &mdash; Today</b><br>
-High 00&deg;C &middot; Low 00&deg;C &middot; conditions<br>
-Rain 00&percnt; &middot; Wind 00 km/h<br>
-Sunrise 00:00 &middot; Sunset 00:00
+<b>Seeheim-Jugenheim &mdash; Tuesday 22 December</b><br>
+High 7&deg;C &middot; Low 2&deg;C &middot; foggy, cold, dry<br>
+Rain: none expected &middot; Wind: light, around 8 km/h<br>
+Sunrise ~08:20 &middot; Sunset ~16:25 (approx.)
 </div>
+<p>A grey, foggy and cold day in the Bergstra&szlig;e, staying dry throughout. Little wind, so it will feel calm but raw &mdash; worth a warm coat and allowing extra time if the fog settles on the roads.</p>
 
 <div class="kicker">The Claude Times &middot; generated automatically each morning</div>
 ]]></content:encoded>
