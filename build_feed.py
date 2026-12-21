@@ -27,7 +27,7 @@ def new_item(title, body_html, when):
         f"      <link>{html.escape(SITE_LINK)}#{guid}</link>\n"
         f"      <guid isPermaLink=\"false\">{guid}</guid>\n"
         f"      <pubDate>{pub}</pubDate>\n"
-        f"      <description>{html.escape(title)} for {when.strftime('%d %B %Y')}</description>\n"
+        f"      <description><![CDATA[{body_html}]]></description>\n"
         f"      <content:encoded><![CDATA[{body_html}]]></content:encoded>\n"
         "    </item>"
     )
