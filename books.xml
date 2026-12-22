@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:kindle-daily:books</id>
   <title>Kindle books</title>
-  <updated>2026-12-22T14:26:10Z</updated>
+  <updated>2026-12-22T19:18:10Z</updated>
   <link rel="self" type="application/atom+xml;profile=opds-catalog;kind=acquisition" href="https://raw.githubusercontent.com/Matthewhdk2/kindle-daily/main/books.xml"/>
+  <entry>
+    <title>Chemistry SL - Full Notes</title>
+    <id>urn:sha256:f29036c6c895a1ffd0f1958aa86b4a72</id>
+    <updated>2026-12-22T19:18:10Z</updated>
+    <author><name>Claude</name></author>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="books/chemistry-sl.epub"/>
+  </entry>
   <entry>
     <title>Maths AA HL - Full Notes</title>
     <id>urn:sha256:ccc2939b9020e367887dd7854709b9e4</id>
-    <updated>2026-12-22T14:26:10Z</updated>
+    <updated>2026-12-22T19:18:10Z</updated>
     <author><name>Claude</name></author>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="books/maths-aa-hl.epub"/>
   </entry>
