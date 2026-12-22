@@ -18,20 +18,21 @@ def metadata(path):
         opf = z.read(re.search(r'full-path="([^"]+)"', container).group(1)).decode("utf-8")
     title = re.search(r"<dc:title[^>]*>(.*?)</dc:title>", opf, re.S)
     author = re.search(r"<dc:creator[^>]*>(.*?)</dc:creator>", opf, re.S)
-    return (html.unescape(title.group(1).strip()) if title else path.stem,
-            html.unescape(author.group(1).strip()) if author else None)
+    # KOReader names the file "author - title", and turns ":" into "_".
+    title = html.unescape(title.group(1).strip()) if title else path.stem
+    author = html.unescape(author.group(1).strip()) if author else "Claude"
+    return title.replace(": ", " - "), author
 
 
 def entry(path, now):
     title, author = metadata(path)
     digest = hashlib.sha256(path.read_bytes()).hexdigest()[:32]
-    author_xml = f"    <author><name>{html.escape(author)}</name></author>\n" if author else ""
     return (
         "  <entry>\n"
         f"    <title>{html.escape(title)}</title>\n"
         f"    <id>urn:sha256:{digest}</id>\n"
         f"    <updated>{now}</updated>\n"
-        f"{author_xml}"
+        f"    <author><name>{html.escape(author)}</name></author>\n"
         '    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip"'
         f' href="books/{html.escape(path.name)}"/>\n'
         "  </entry>\n"
