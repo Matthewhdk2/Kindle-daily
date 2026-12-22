@@ -6,6 +6,38 @@
     <description>A daily newspaper generated each morning for Matthew.</description>
     <lastBuildDate>Tue, 22 Dec 2026 04:56:39 +0000</lastBuildDate>
     <item>
+      <title>Book catalogue link</title>
+      <link>https://raw.githubusercontent.com/Matthewhdk2/kindle-daily/main/feed.xml#2026-12-22</link>
+      <guid isPermaLink="false">book-catalogue</guid>
+      <pubDate>Tue, 22 Dec 2026 14:23:43 +0000</pubDate>
+      <description><![CDATA[<p style="font-size:1.3em;text-align:center"><b><a href="https://raw.githubusercontent.com/Matthewhdk2/kindle-daily/main/books.xml">TAP THIS LINK, THEN CHOOSE COPY</a></b></p>
+<p>This is the address of your book catalogue. After copying it:</p>
+<ol>
+<li>Open the top menu and tap the filing cabinet icon to go back to your files.</li>
+<li>Open the top menu again, tap the magnifying glass, then <b>OPDS catalog</b>.</li>
+<li>Tap the three lines at the top left, then <b>Add catalog</b>.</li>
+<li>Type one letter, such as B, in the <b>Catalog name</b> box.</li>
+<li>Tap the <b>Catalog URL</b> box, then hold your finger on it and tap <b>Paste</b>. Tap <b>Save</b>.</li>
+<li>Tap B in the list, then tap the book.</li>
+<li>Tap <b>Choose folder</b>, then the house at the top left. Hold your finger on the first line and tap <b>Choose</b>. This keeps the book out of the news folder.</li>
+<li>Tap <b>EPUB</b> to download, then <b>Read now</b>.</li>
+</ol>
+<p>You only do this once. Next time, start at step 2, tap B, and new books will be there.</p>]]></description>
+      <content:encoded><![CDATA[<p style="font-size:1.3em;text-align:center"><b><a href="https://raw.githubusercontent.com/Matthewhdk2/kindle-daily/main/books.xml">TAP THIS LINK, THEN CHOOSE COPY</a></b></p>
+<p>This is the address of your book catalogue. After copying it:</p>
+<ol>
+<li>Open the top menu and tap the filing cabinet icon to go back to your files.</li>
+<li>Open the top menu again, tap the magnifying glass, then <b>OPDS catalog</b>.</li>
+<li>Tap the three lines at the top left, then <b>Add catalog</b>.</li>
+<li>Type one letter, such as B, in the <b>Catalog name</b> box.</li>
+<li>Tap the <b>Catalog URL</b> box, then hold your finger on it and tap <b>Paste</b>. Tap <b>Save</b>.</li>
+<li>Tap B in the list, then tap the book.</li>
+<li>Tap <b>Choose folder</b>, then the house at the top left. Hold your finger on the first line and tap <b>Choose</b>. This keeps the book out of the news folder.</li>
+<li>Tap <b>EPUB</b> to download, then <b>Read now</b>.</li>
+</ol>
+<p>You only do this once. Next time, start at step 2, tap B, and new books will be there.</p>]]></content:encoded>
+    </item>
+    <item>
       <title>The Claude Times — Tuesday 22 December 2026</title>
       <link>https://raw.githubusercontent.com/Matthewhdk2/kindle-daily/main/feed.xml#2026-12-22</link>
       <guid isPermaLink="false">2026-12-22</guid>
